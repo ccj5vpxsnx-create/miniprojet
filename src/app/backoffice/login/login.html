@@ -1,0 +1,47 @@
+<div class="container">
+  <div class="row justify-content-center align-items-center min-vh-100">
+    <div class="col-md-6 col-lg-4">
+      <div class="card shadow-lg border-0" style="border-radius: 15px;">
+        <div class="card-body p-5">
+          <h2 class="text-center mb-4" style="color: #e75480;">
+            <i class="bi bi-music-note-beamed"></i> Connexion Admin
+          </h2>
+
+          <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+            <div class="mb-4">
+              <label for="username" class="form-label fw-bold" style="color: #e75480;">
+                Login :
+              </label>
+              <input type="text" id="username" class="form-control form-control-lg"placeholder="Entrez votre login (admin)" formControlName="username"style="border-color: #e75480; border-width: 2px;" />
+              <div>
+                @if(loginName?.invalid && loginName?.dirty){
+                <div class="alert alert-danger">
+                  Le nom doit commencer par une majuscule
+                </div>
+                }
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <label for="password" class="form-label fw-bold" style="color: #e75480;">
+                Mot de passe :
+              </label>
+              <input id="password" type="password" class="form-control form-control-lg"placeholder="Entrez votre mot de passe (8 caractères minimum)" formControlName="password"style="border-color: #e75480; border-width: 2px;" />
+              <div>
+                @if(password?.invalid && password?.dirty){
+                <div class="alert alert-danger">
+                  Le mot de passe doit contenir au moins 8 caractères
+                </div>
+                }
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-lg w-100 text-white fw-bold"style="background-color: #e75480; border: none;">
+              Se connecter
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

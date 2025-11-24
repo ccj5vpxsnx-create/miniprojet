@@ -1,0 +1,80 @@
+.stat-card {
+  background: linear-gradient(135deg, #e75480 0%, #ff6b9d 100%);
+  border-radius: 15px;
+  padding: 30px;
+  color: white;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(231, 84, 128, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(231, 84, 128, 0.4);
+}
+
+.stat-icon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.stat-label {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.category-stats {
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.category-stats h3 {
+  font-weight: bold;
+}
+
+.table {
+  margin-top: 20px;
+}
+
+.table thead {
+  background-color: #e75480;
+  color: white;
+}
+
+.table thead th {
+  border: none;
+  padding: 15px;
+  font-weight: 600;
+}
+
+.table tbody td {
+  padding: 15px;
+  vertical-align: middle;
+}
+
+.progress {
+  height: 25px;
+  border-radius: 10px;
+  background-color: #f0f0f0;
+}
+
+.progress-bar {
+  background: linear-gradient(135deg, #e75480 0%, #ff6b9d 100%);
+  border-radius: 10px;
+  transition: width 0.6s ease;
+}
+
+.nav-link.active {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 5px;
+}

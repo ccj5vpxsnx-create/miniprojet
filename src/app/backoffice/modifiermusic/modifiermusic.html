@@ -1,0 +1,63 @@
+<div class="container my-4">
+  <h1 class="text-center mb-4" style="color:#e75480; font-size: 1.8rem;">Modifier une musique</h1>
+  
+  <form [formGroup]="musicForm" (ngSubmit)="modifierMusic()" class="row g-3">
+
+    <div class="col-12">
+      <label class="form-label small fw-bold">ID</label>
+      <input type="number" formControlName="id" class="form-control form-control-sm" readonly>
+    </div>
+
+    <div class="col-md-6">
+      <label class="form-label small fw-bold">Nom Artiste</label>
+      <input type="text" formControlName="nomartiste" class="form-control form-control-sm">
+    </div>
+
+    <div class="col-md-6">
+      <label class="form-label small fw-bold">Titre</label>
+      <input type="text" formControlName="titre" class="form-control form-control-sm">
+    </div>
+
+    <div class="col-md-6">
+      <label class="form-label small fw-bold">URL Photo</label>
+      <input type="text" formControlName="photo" class="form-control form-control-sm">
+    </div>
+
+    <div class="col-md-6">
+      <label class="form-label small fw-bold">Genre</label>
+      <input type="text" formControlName="genre" class="form-control form-control-sm">
+    </div>
+
+    <div class="col-md-6">
+      <label class="form-label small fw-bold">Durée</label>
+      <input type="number" formControlName="duree" class="form-control form-control-sm" min="1">
+    </div>
+
+    <div class="col-md-6">
+      <label class="form-label small fw-bold">Catégorie</label>
+      <input type="text" formControlName="categorie" class="form-control form-control-sm">
+    </div>
+
+    <div class="col-12">
+      <label class="form-label small fw-bold">URL Audio</label>
+      <input type="text" formControlName="audioURL" class="form-control form-control-sm">
+    </div>
+
+    <div class="col-12">
+      <label class="form-label small fw-bold">Description</label>
+      <textarea formControlName="description" class="form-control form-control-sm" rows="2"></textarea>
+    </div>
+
+    <div class="col-12">
+      <label class="form-label small fw-bold">Date Création</label>
+      <input type="date" formControlName="dateCreation" class="form-control form-control-sm">
+    </div>
+
+    <div class="col-12 mt-3">
+      <button type="submit" class="btn btn-danger btn-sm w-100 fw-bold">
+        Modifier
+      </button>
+    </div>
+
+  </form>
+</div>

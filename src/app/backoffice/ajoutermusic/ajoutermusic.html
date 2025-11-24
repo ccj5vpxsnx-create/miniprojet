@@ -1,0 +1,82 @@
+<div class="container my-4">
+  <h1 class="text-center mb-4" style="color:#e75480; font-size: 1.8rem;">Ajouter une musique</h1>
+  
+  <form [formGroup]="musicForm" (ngSubmit)="onSubmit()" class="row g-3">
+
+    <div class="col-12">
+      <label class="form-label small fw-bold">ID</label>
+      <input type="number" formControlName="id" class="form-control form-control-sm" readonly>
+    </div>
+    <div class="col-md-6">
+      <label class="form-label small fw-bold">Nom Artiste</label>
+      <input type="text" formControlName="nomartiste" class="form-control form-control-sm" placeholder="">
+      @if(nomartiste?.invalid && nomartiste?.dirty){
+        <div class="text-danger small mt-1">
+         attention! Minimum 4 caractères 
+        </div>
+      }
+    </div>
+
+    <div class="col-md-6">
+      <label class="form-label small fw-bold">Titre</label>
+      <input type="text" formControlName="titre" class="form-control form-control-sm" placeholder="">
+      @if(titre?.invalid && titre?.dirty){
+        <div class="text-danger small mt-1">
+          attention!Minimum 3 caractères 
+        </div>
+      }
+    </div>
+    <div class="col-md-6">
+      <label class="form-label small fw-bold">URL Photo</label>
+      <input type="text" formControlName="photo" class="form-control form-control-sm" placeholder="">
+    </div>
+
+    <div class="col-md-6">
+      <label class="form-label small fw-bold">Genre</label>
+      <input type="text" formControlName="genre" class="form-control form-control-sm" placeholder="">
+    </div>
+    <div class="col-md-6">
+      <label class="form-label small fw-bold">Durée (min)</label>
+      <input type="number" formControlName="duree" class="form-control form-control-sm" min="1" placeholder="">
+    </div>
+
+    <div class="col-md-6">
+      <label class="form-label small fw-bold">Catégorie</label>
+      <input type="text" formControlName="categorie" class="form-control form-control-sm" placeholder="">
+      @if(categorie?.invalid && categorie?.dirty){
+        <div class="text-danger small mt-1">
+          attention!Minimum 4 caractères requis
+        </div>
+      }
+    </div>
+
+    <div class="col-12">
+      <label class="form-label small fw-bold">URL Audio</label>
+      <input type="text" formControlName="audioURL" class="form-control form-control-sm" placeholder="">
+    </div>
+
+    <div class="col-12">
+      <label class="form-label small fw-bold">Description</label>
+      <textarea formControlName="description" class="form-control form-control-sm" rows="2" placeholder=""></textarea>
+    </div>
+
+    <div class="col-md-6">
+      <label class="form-label small fw-bold">Date Création</label>
+      <input type="date" formControlName="dateCreation" class="form-control form-control-sm">
+    </div>
+
+    <div class="col-md-6">
+      <label class="form-label small fw-bold">Statut</label>
+      <select formControlName="ouvert" class="form-select form-select-sm">
+        <option value="true">Ouvert</option>
+        <option value="false">Fermé</option>
+      </select>
+    </div>
+    <div class="col-12 mt-3">
+      <button type="submit" class="btn btn-danger btn-sm w-100 fw-bold" [disabled]="musicForm.invalid">
+        Ajouter la Musique
+      </button>
+    </div>
+
+  </form>
+</div>

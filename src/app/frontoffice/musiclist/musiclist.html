@@ -1,0 +1,56 @@
+<div class="container py-4">
+  <h1 class="mb-4 text-center" style="color: #e75480;">Liste des chansons tunisiennes</h1>
+
+  <div class="row mb-3">
+    <p>Recherche par :</p>
+    <div class="col-md-6">
+      <label class="form-label fw-bold">Durée</label>
+      <select class="form-select" [(ngModel)]="selectedDuree" (change)="Filtrer()">
+        <option value="">Toutes</option>
+        <option value="2">2 min</option>
+        <option value="3">3 min</option>
+        <option value="4">4 min</option>
+        <option value="5">5 min</option>
+        <option value="6">6 min</option>
+        <option value="7">7 min</option>
+      </select>
+    </div>
+    
+    <div class="col-md-6">
+      <label class="form-label fw-bold">Catégorie</label>
+      <select class="form-select" [(ngModel)]="selectedCategorie" (change)="Filtrer()">
+        <option value="">Toutes</option>
+        <option value="Patrimoine">Patrimoine</option>
+        <option value="Populaire">Populaire</option>
+        <option value="traditionnel">Traditionnel</option>
+        <option value="Moderne">Moderne</option>
+        <option value="mezwed">Mezwed</option>
+      </select>
+    </div>
+  </div>
+
+ 
+  <div class="row g-3">
+  
+    @for (m of filteredMusic; track m.id) {
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="card h-100 text-center shadow-sm">
+          <img [src]="m.photo" class="card-img-top" [alt]="m.titre" 
+               style="height:150px; object-fit:cover;">
+          <div class="card-body d-flex flex-column">
+            <h6 class="card-title text-dark">{{ m.titre }}</h6>
+            <p class="card-text text-secondary small flex-grow-1">
+              <strong>Artiste:</strong> {{ m.nomartiste }}
+            </p>
+            <p class="card-text small text-muted">
+              <strong>Durée:</strong> {{ m.duree }} min
+            </p>
+            <a class="btn btn-sm w-100 text-white fw-bold mt-auto" style="background-color: #e75480; border: none;"[routerLink]="['/musicData', m.id]">
+              Détails
+            </a>
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+</div>

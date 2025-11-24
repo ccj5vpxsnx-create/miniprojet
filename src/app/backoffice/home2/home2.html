@@ -1,0 +1,47 @@
+<!-- Menu simple -->
+<ul class="nav justify-content-center bg-danger" style="padding: 15px; background-color: #e75480;">
+  <li class="nav-item">
+    <a class="nav-link text-white fw-bold" routerLink="/home2" routerLinkActive="active">Accueil</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link text-white fw-bold" routerLink="/listmusic" routerLinkActive="active">Liste des musiques</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link text-white fw-bold" routerLink="/modifiermdp" routerLinkActive="active">Modifier le mot de passe</a>
+  </li>
+</ul>
+
+<div class="container py-4">
+  <h1 class="text-center mb-4" style="color: #e75480;">Statistiques</h1>
+  <div class="d-flex justify-content-center gap-3 flex-wrap">
+
+    <div class="card text-center shadow-sm p-3 flex-fill" style="min-width: 200px;">
+      <div class="card-body">
+        <h2 class="fw-bold">{{ totalMusics }}</h2>
+        <p class="text-muted">Musiques totales</p>
+      </div>
+    </div>
+
+    <div class="card text-center shadow-sm p-3 flex-fill" style="min-width: 200px;">
+      <div class="card-body">
+        <h2 class="fw-bold">{{ moyenne }} min</h2>
+        <p class="text-muted">Durée moyenne</p>
+      </div>
+    </div>
+
+    <div class="card text-center shadow-sm p-3 flex-fill" style="min-width: 200px;">
+      <div class="card-body">
+        <h2 class="fw-bold">{{ totalCategories }}</h2>
+        <p class="text-muted">Catégories</p>
+      </div>
+    </div>
+
+    <div class="card text-center shadow-sm p-3 flex-fill" style="min-width: 200px;">
+      <div class="card-body">
+        <h2 class="fw-bold">{{ totalGenres }}</h2>
+        <p class="text-muted">Genres</p>
+      </div>
+    </div>
+
+  </div>
+</div>

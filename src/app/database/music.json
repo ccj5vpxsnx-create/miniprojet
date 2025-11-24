@@ -1,0 +1,114 @@
+{
+  "musics": [
+    {
+      "id": "1",
+      "nomartiste": "Artiste Inconnu",
+      "titre": "Malouf Tunisien",
+      "photo": "/Malouftunisien.jpg",
+      "genre": "Traditionnel",
+      "duree": 5,
+      "ouvert": true,
+      "audioURL": "https://youtu.be/ff7BNhzcSEw?si=NTcrGCkmp7iYjjmO",
+      "description": "Une musique traditionnelle tunisienne appelée Malouf.",
+      "dateCreation": "2021-03-10",
+      "categorie": "Traditionnel",
+      "comments": []
+    },
+    {
+      "id": "2",
+      "nomartiste": "Lotfi Bouchnak",
+      "titre": "Ye Lella wink",
+      "photo": "/lotfi.jpg",
+      "genre": "Traditionnel",
+      "duree": 6,
+      "ouvert": true,
+      "audioURL": "https://youtu.be/mamsBaHhXy8?si=uDlUAuRZw062KIlF",
+      "description": "Chanson populaire interprétée par Lotfi Bouchnak.",
+      "dateCreation": "2019-05-20",
+      "categorie": "Traditionnel",
+      "comments": [
+        {
+          "nom": "Saeea",
+          "message": "wawbbbh",
+          "date": "2024-12-10"
+        },
+        {
+          "nom": "Vhjsvhjzbvjhzvb",
+          "message": "vbzjhvhjz",
+          "date": "5485-04-05"
+        },
+        {
+          "nom": "Hbfkejbjk\"f",
+          "message": "fbvvkerbvvjkb",
+          "date": "2444-10-12"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "nomartiste": "Hedi Habbouba",
+      "titre": "Lila welmezwed",
+      "photo": "/habouba.jpg",
+      "genre": "Mezwed",
+      "duree": 8,
+      "ouvert": true,
+      "audioURL": "https://youtu.be/834rLDgrZIk?si=S_S54PxAUxpVDyCP",
+      "description": "Un classique du mezoued tunisien par le maître Hedi Habbouba.",
+      "dateCreation": "2018-07-15",
+      "categorie": "Populaire",
+      "comments": [
+        {
+          "nom": "Kvjkerbfz",
+          "message": "hbzhjbvzjkebj",
+          "date": "2024-12-10"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "nomartiste": "Fatma Boussaha",
+      "titre": "Win Ybi3ou Fik",
+      "photo": "/fatma.jpg",
+      "genre": "Mezwed",
+      "duree": 7,
+      "ouvert": true,
+      "audioURL": "https://youtu.be/VV1Ip4iVIlI?si=hH_leWX1Y_tDvlDY",
+      "description": "Chanson mezoued très connue de la grande Fatma Boussaha.",
+      "dateCreation": "2020-01-12",
+      "categorie": "Populaire",
+      "comments": []
+    },
+    {
+      "id": "5",
+      "nomartiste": "Hedi Donia",
+      "titre": "tbarkallah ye hawet",
+      "photo": "/hedidonia.jpg",
+      "genre": "Mezwed",
+      "duree": 9,
+      "ouvert": true,
+      "audioURL": "https://youtu.be/bGjEEHfyWOU?si=BU3-LBhpSvF-_wbh",
+      "description": "Tube incontournable du mezoued par Hedi Donia.",
+      "dateCreation": "2017-04-22",
+      "categorie": "Populaire",
+      "comments": []
+    },
+    {
+      "id": "8",
+      "nomartiste": "Zokra",
+      "titre": "Instrumental Zokra",
+      "photo": "/zokra.jpg",
+      "genre": "Instrumental",
+      "duree": 4,
+      "ouvert": true,
+      "audioURL": "https://youtu.be/zAQKI9xuih0?si=ajo4m5Vv5xotOZ1j",
+      "description": "Morceau instrumental traditionnel joué à la zokra (cornemuse tunisienne).",
+      "dateCreation": "2022-02-18",
+      "categorie": "Traditionnel",
+      "comments": []
+    }
+  ],
+  "admin": {
+    "username": "Admin",
+    "password": "12345678"
+  }
+}

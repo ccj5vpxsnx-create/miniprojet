@@ -1,0 +1,87 @@
+<div class="container py-3">
+  <div class="card shadow-sm mx-auto" style="max-width: 450px;">
+    <img [src]="photo" class="card-img-top" [alt]="titre" style="height:200px; object-fit:cover;">
+    
+    <div class="card-body p-3">
+<h4 class="card-title text-primary mb-2">{{ titre | majuscule }}</h4>      
+      <div class="row small mb-3">
+        <div class="col-6"><strong>Artiste:</strong><br>{{ nomartiste }}</div>
+        <div class="col-6"><strong>Genre:</strong><br>{{ genre }}</div>
+        <div class="col-6"><strong>Durée:</strong><br>{{ duree }} min</div>
+        <div class="col-6"><strong>Catégorie:</strong><br>{{ categorie }}</div>
+        <div class="col-12 mt-2">
+          <strong>Description:</strong><br>
+          <span class="text-muted">{{ description }}</span>
+        </div>
+        <div class="col-6"><strong>Date:</strong><br>{{ dateCreation }}</div>
+        <div class="col-6">
+          <strong>Statut:</strong><br>
+          <span [class]="ouvert ? 'text-success' : 'text-danger'">
+            {{ ouvert  }}
+          </span>
+        </div>
+      </div>
+
+      <div class="mt-3">
+        <h5 class="border-bottom pb-1 text-primary small">
+          Commentaires ({{ comments.length }})
+        </h5>
+        
+        @if (comments && comments.length > 0) {
+          <div class="comment-section mt-2">
+            @for (comment of comments; track $index) {
+              <div class="card mb-2 border-0 bg-light">
+                <div class="card-body p-2">
+                  <div class="d-flex justify-content-between align-items-start mb-1">
+<h6 class="card-title text-dark mb-0 small fw-bold">{{ comment.nom | majuscule }}</h6> 
+                   <small class="text-muted">{{ comment.date }}</small>
+                  </div>
+                  <p class="card-text mb-0 text-dark small">{{ comment.message }}</p>
+                </div>
+              </div>
+            }
+          </div>
+        } 
+      </div>
+
+      
+        <h5 class="mt-3 small fw-bold">Ajouter un commentaire</h5>
+
+        <form [formGroup]="commentForm" (ngSubmit)="onaddcomment()" class="small">
+          <div class="mb-2">
+            <label class="form-label small">Nom</label>
+            <input type="text" class="form-control form-control-sm" formControlName="nom">
+            @if (commentNom?.invalid && commentNom?.touched) {
+              <div class="text-danger small">
+                @if (commentNom?.errors?.['pattern']) {
+                  <div>Doit commencer par une majuscule</div>
+                }
+              </div>
+            }
+          </div>
+
+          <div class="mb-2">
+            <label class="form-label small">Message</label>
+            <textarea class="form-control form-control-sm" formControlName="message" rows="2"></textarea>
+            @if (commentMessage?.invalid && commentMessage?.touched) {
+              <div class="text-danger small">
+                @if (commentMessage?.errors?.['minlength']) {
+                  <div>Minimum 5 caractères</div>
+                }
+              </div>
+            }
+          </div>
+
+          <div class="mb-2">
+            <label class="form-label small">Date</label>
+            <input type="date" class="form-control form-control-sm" formControlName="date">
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-sm w-100" [disabled]="commentForm.invalid">
+            Ajouter
+          </button>
+        </form>
+       
+    </div>
+  </div>
+</div>
